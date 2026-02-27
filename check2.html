@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Giới Thiệu Văn Hóa Các Vùng Miền Việt Nam</title>
+    <link rel="stylesheet" href="style2.css">
+    <style>
+        .marquee-container {
+            background: #333;
+            color: white;
+            padding: 15px 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 15s linear infinite;
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        @keyframes marquee {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(-100%, 0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <nav class="nav-mobile">
+            <ion-icon name="menu-outline" class="menu-toggler"></ion-icon>
+        </nav>
+
+        <div class="side-bar">
+            <nav>
+                <ul class="nav">
+                    <li><a href="#" class="active" data-page="about">Trang chủ</a></li>
+                    <li><a href="#" data-page="portfolio">Địa điểm</a></li>
+                    <li><a href="#" data-page="contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="social-btn-groups">
+                <a href="https://www.instagram.com/tygoon_tg/" target="_blank" class="btn">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://www.facebook.com/nguyenhongtigonn" target="_blank" class="btn">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+            </div>
+
+            <div class="side-bar-footer">
+                <p class="copyright">&copy; 2026 all right <br>reserved</p>
+            </div>
+        </div>
+
+        <section class="about page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="hero-content-wrapper">
+                        <p class="title"></p>
+                        <header class="marquee-container">
+                            <div class="marquee-text">Chào mừng bạn đến với Website giới thiệu địa điểm du lịch Việt Nam - Trải nghiệm văn hóa đa dạng!</div>
+                        </header>
+                        <h1 class="name">Giới thiệu về văn hóa, hình ảnh các vùng miền</h1>
+                        <div class="description">
+                            <li>
+                                <h3>Mỗi vùng miền đều có một đặc điểm riêng biệt về văn hóa, ẩm thực và phong cảnh.
+                                </h3>
+                                <h3>Cùng khám phá các vùng miền nổi bật của Việt Nam nào!</h3>
+                            </li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </section>
+        <section class="portfolio page ">
+            <h1 class="section-heading">Hình ảnh các vùng miền</h1>
+            <ul class="filter-box">
+                <li class="filter-item active" data-filter="all">Tất cả</li>
+                <li class="filter-item" data-filter="media">Bắc</li>
+                <li class="filter-item" data-filter="soundcloud">Trung</li>
+                <li class="filter-item" data-filter="Vimeo">Nam</li>
+            </ul>
+
+            <div class="portfolio-items-group">
+                <div class="portfolio-item active" data-category="media">
+                    <img src="Bắc/dia-diem-chup-anh-dep-o-ha-noi-banner.jpg" alt="name" class="item-img">
+                    <div class="item-category">Media</div>
+                </div>
+                <div class="portfolio-item active" data-category="media">
+                    <img src="Bắc/maxresdefault.jpg" alt="name" class="item-img">
+                    <div class="item-category">Media</div>
+                </div>
+                <div class="portfolio-item active" data-category="media">
+                    <img src="Bắc/QN.webp" alt="name" class="item-img">
+                    <div class="item-category">Media</div>
+                </div>
+                <div class="portfolio-item active" data-category="soundcloud">
+                    <img src="Trung/OWpyp4tN-check-in-hue-banner.jpg" alt="name" class="item-img">
+                    <div class="item-category">SoundCloud</div>
+                </div>
+                <div class="portfolio-item active" data-category="soundcloud">
+                    <img src="Trung/phu-yen-featured-1.webp" alt="name" class="item-img">
+                    <div class="item-category">SoundCloud</div>
+                </div>
+                <div class="portfolio-item active" data-category="soundcloud">
+                    <img src="Trung/top-15-cac-dia-diem-du-lich-da-nang-hot-nhat-ban-khong-the-bo-qua-5ed9cb93af7eb.jpg" alt="name" class="item-img">
+                    <div class="item-category">SoundCloud</div>
+                </div>
+                <div class="portfolio-item active" data-category="Vimeo">
+                    <img src="Nam/1669968003-phong-canh-tp-hcm-anh-doc-lap-47-1353.jpg" alt="name" class="item-img">
+                    <div class="item-category">Vimeo</div>
+                </div>
+                <div class="portfolio-item active" data-category="Vimeo">
+                    <img src="Nam/danh-lam-thang-canh-ben-tre-thumbnail.jpg" alt="name" class="item-img">
+                    <div class="item-category">Vimeo</div>
+                </div>
+                <div class="portfolio-item active" data-category="Vimeo">
+                    <img src="Nam/OIP.webp" alt="name" class="item-img">
+                    <div class="item-category">Vimeo</div>
+                </div>
+            </div>
+
+
+        </section>
+        <section class="contact page">
+            <h1 class="section-heading">Liên Hệ</h1>
+            <h4 class="section-sub-heading">Get in Touch</h4>
+
+            <div class="contact-info">
+                <div class="info-box">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <p>033894JQKA</p>
+                </div>
+
+                <div class="info-box">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <p>Tuy Hòa, Đắk Lắk</p>
+                </div>
+
+                <div class="info-box">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <p>cauchunho@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form action="https://mail.google.com/mail/u/0/?hl=vi#inbox" method="post">
+                    <div class="form-grid">
+                        <div class="grid-left">
+                            <input type="text" required placeholder="Họ và tên" autocomplete="off">
+                            <input type="email" required placeholder="Email" autocomplete="off">
+                            <input type="text" required placeholder="Nghề nghiệp" autocomplete="off">
+                        </div>
+
+                        <div class="grid-right">
+                            <textarea placeholder="Lời nhắn" text-align="center"></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit">Gửi</button>
+
+                </form>
+            </div>
+        </section>
+    </div>
+
+
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
